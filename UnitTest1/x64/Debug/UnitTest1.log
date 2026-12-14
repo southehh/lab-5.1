@@ -1,0 +1,5 @@
+﻿  UnitTest1.cpp
+C:\Users\mihag\source\repos\pr5.1\UnitTest1\UnitTest1.cpp(3,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file '/UnitTest1.cpp')
+  
+  UnitTest1.vcxproj -> C:\Users\mihag\source\repos\pr5.1\x64\Debug\UnitTest1.dll
